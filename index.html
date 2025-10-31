@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ortho-Trauma Care | Fred M. Makori</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <h1 class="logo">Ortho<span>Trauma</span>Care</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="btn" id="bookBtn">Book Now</button>
+    </div>
+  </header>
+
+ <section class="hero" id="home" style="background-image: url('images/hero.jpg');">
+  <div class="hero-content">
+    <h1>Where Expertise Meets Experience</h1>
+    <p>Professional Trauma & Orthopaedic Care by <strong>Fred M. Makori</strong></p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-flex">
+      <div class="about-text fade-in">
+        <h2>About Us</h2>
+        <p>
+          <strong>Fred M. Makori</strong> is a dedicated Trauma Orthopaedic Officer offering
+          compassionate and professional care to patients across <strong>Rongai, Kajiado, Nairobi</strong>,
+          and <strong>Nakuru</strong>. At Ortho-Trauma Care, we focus on advanced orthopaedic services,
+          trauma management, and long-term recovery to help you get back on your feet.
+        </p>
+      </div>
+      <div class="about-img fade-in">
+        <img src="images/about.jpg" alt="Dr Fred M. Makori" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <div class="service-card fade-in">
+          <img src="images/fracture.jpg" alt="Fracture management" />
+          <h3>Fracture Management</h3>
+          <p>Comprehensive treatment for bone fractures and injuries.</p>
+        </div>
+        <div class="service-card fade-in">
+          <img src="images/consultation.jpg" alt="Consultation" />
+          <h3>Orthopaedic Consultation</h3>
+          <p>Expert advice and care for bones, joints, and spine conditions.</p>
+        </div>
+        <div class="service-card fade-in">
+          <img src="images/trauma.jpg" alt="Trauma care" />
+          <h3>Trauma Care</h3>
+          <p>Professional care and rehabilitation for trauma-related injuries.</p>
+        </div>
+        <div class="service-card fade-in">
+          <img src="images/pain.jpg" alt="Pain management" />
+          <h3>Joint & Back Pain</h3>
+          <p>Personalized pain management for improved mobility and comfort.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container fade-in">
+      <h2>Contact Us</h2>
+      <p>Reach us for appointments or inquiries.</p>
+      <ul>
+        <li><strong>Phone:</strong> +254 715002300</li>
+        <li><strong>Email:</strong> fredmakori@gmail.com</li>
+        <li><strong>Locations:</strong> Rongai | Kajiado | Nairobi | Nakuru</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ortho-Trauma Care. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Appointment Popup -->
+  <div class="popup" id="popupForm">
+    <div class="popup-content">
+      <span class="close">&times;</span>
+      <h2>Book an Appointment</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <input type="text" placeholder="Phone Number" required />
+        <textarea placeholder="Describe your issue..." rows="4"></textarea>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
