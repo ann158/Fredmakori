@@ -1,20 +1,24 @@
-// Fade-in + Bounce on scroll
+// Fade-in on scroll using IntersectionObserver
 const fadeEls = document.querySelectorAll(".fade-in");
 
-window.addEventListener("scroll", () => {
-  fadeEls.forEach((el) => {
-    const pos = el.getBoundingClientRect().top;
-    if (pos < window.innerHeight - 100) {
-      el.style.opacity = "1";
-      el.style.transform = "translateY(0)";
-      el.classList.add("bounce");
-    }
-  });
-});
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15 }
+);
+
+fadeEls.forEach((el) => observer.observe(el));
 
 // Popup form elements
 const popup = document.getElementById("popupForm");
 const bookBtn = document.getElementById("bookBtn");
+const bookBtn2 = document.getElementById("bookBtn2");
 const closeBtn = document.querySelector(".close");
 const form = popup.querySelector("form");
 
@@ -31,7 +35,11 @@ thankYouPopup.innerHTML = `
 document.body.appendChild(thankYouPopup);
 
 // Open booking form
-bookBtn.addEventListener("click", () => (popup.style.display = "flex"));
+function openPopup() {
+  popup.style.display = "flex";
+}
+bookBtn.addEventListener("click", openPopup);
+if (bookBtn2) bookBtn2.addEventListener("click", openPopup);
 
 // Close booking form
 closeBtn.addEventListener("click", () => (popup.style.display = "none"));

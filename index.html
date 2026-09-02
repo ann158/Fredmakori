@@ -4,14 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ortho-Trauma Care | Fred M. Makori</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script defer src="script.js"></script>
 </head>
 <body>
-  <!-- Navbar -->
+
   <header class="navbar">
     <div class="container nav-container">
-      <h1 class="logo">Ortho<span>Trauma</span>Care</h1>
+      <span class="logo">Ortho<span class="logo-accent">Trauma</span>Care</span>
       <nav>
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
@@ -24,19 +27,34 @@
     </div>
   </header>
 
- <section class="hero" id="home" style="background-image: url('images/hero.jpg');">
-  <div class="hero-content">
-    <h1>Where Expertise Meets Experience</h1>
-    <p>Professional Trauma & Orthopaedic Care by <strong>Fred M. Makori</strong></p>
-    <a href="#contact" class="btn">Get in Touch</a>
-  </div>
-</section>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Rongai &middot; Kajiado &middot; Nairobi &middot; Nakuru</p>
+        <h1>Where expertise meets experience</h1>
+        <p class="hero-sub">Professional Trauma &amp; Orthopaedic Care by <strong>Fred M. Makori</strong></p>
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+      <div class="hero-portrait">
+        <div class="portrait-frame">
+          <img src="images/hero.jpg" alt="Fred M. Makori" />
+        </div>
+        <div class="credential-badge">
+          <p class="badge-title">Fred M. Makori</p>
+          <p class="badge-sub">Trauma Orthopaedic Officer</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <!-- About -->
   <section class="about" id="about">
     <div class="container about-flex">
+      <div class="about-img fade-in">
+        <img src="images/about.jpg" alt="Dr Fred M. Makori" />
+      </div>
       <div class="about-text fade-in">
-        <h2>About Us</h2>
+        <p class="eyebrow">About Us</p>
+        <h2>Care that puts you back on your feet</h2>
         <p>
           <strong>Fred M. Makori</strong> is a dedicated Trauma Orthopaedic Officer offering
           compassionate and professional care to patients across <strong>Rongai, Kajiado, Nairobi</strong>,
@@ -44,60 +62,72 @@
           trauma management, and long-term recovery to help you get back on your feet.
         </p>
       </div>
-      <div class="about-img fade-in">
-        <img src="images/about.jpg" alt="Dr Fred M. Makori" />
-      </div>
     </div>
   </section>
 
-  <!-- Services -->
   <section class="services" id="services">
     <div class="container">
-      <h2>Our Services</h2>
-      <div class="service-grid">
-        <div class="service-card fade-in">
+      <p class="eyebrow">Our Services</p>
+      <h2>Ways we can help</h2>
+
+      <div class="service-list">
+        <div class="service-row fade-in">
           <img src="images/fracture.jpg" alt="Fracture management" />
-          <h3>Fracture Management</h3>
-          <p>Comprehensive treatment for bone fractures and injuries.</p>
+          <div class="service-copy">
+            <h3>Fracture Management</h3>
+            <p>Comprehensive treatment for bone fractures and injuries.</p>
+          </div>
         </div>
-        <div class="service-card fade-in">
+
+        <div class="service-row fade-in reverse">
           <img src="images/consultation.jpg" alt="Consultation" />
-          <h3>Orthopaedic Consultation</h3>
-          <p>Expert advice and care for bones, joints, and spine conditions.</p>
+          <div class="service-copy">
+            <h3>Orthopaedic Consultation</h3>
+            <p>Expert advice and care for bones, joints, and spine conditions.</p>
+          </div>
         </div>
-        <div class="service-card fade-in">
+
+        <div class="service-row fade-in">
           <img src="images/trauma.jpg" alt="Trauma care" />
-          <h3>Trauma Care</h3>
-          <p>Professional care and rehabilitation for trauma-related injuries.</p>
+          <div class="service-copy">
+            <h3>Trauma Care</h3>
+            <p>Professional care and rehabilitation for trauma-related injuries.</p>
+          </div>
         </div>
-        <div class="service-card fade-in">
+
+        <div class="service-row fade-in reverse">
           <img src="images/pain.jpg" alt="Pain management" />
-          <h3>Joint & Back Pain</h3>
-          <p>Personalized pain management for improved mobility and comfort.</p>
+          <div class="service-copy">
+            <h3>Joint &amp; Back Pain</h3>
+            <p>Personalized pain management for improved mobility and comfort.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
   <section class="contact" id="contact">
-    <div class="container fade-in">
-      <h2>Contact Us</h2>
-      <p>Reach us for appointments or inquiries.</p>
-      <ul>
-        <li><strong>Phone:</strong> +254 715002300</li>
-        <li><strong>Email:</strong> fredmakori@gmail.com</li>
-        <li><strong>Locations:</strong> Rongai | Kajiado | Nairobi | Nakuru</li>
-      </ul>
+    <div class="container contact-flex fade-in">
+      <div class="contact-info">
+        <p class="eyebrow">Contact Us</p>
+        <h2>Reach us for appointments or inquiries</h2>
+        <ul>
+          <li><span class="label">Phone</span><span>+254 715002300</span></li>
+          <li><span class="label">Email</span><span></colgroup><a href="mailto:fredmakori@gmail.com">fredmakori@gmail.com</a></span></li>
+          <li><span class="label">Locations</span><span>Rongai &middot; Kajiado &middot; Nairobi &middot; Nakuru</span></li>
+        </ul>
+      </div>
+      <div class="contact-cta">
+        <p>Ready to take the first step toward recovery?</p>
+        <button class="btn" id="bookBtn2">Book an Appointment</button>
+      </div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer>
-    <p>© 2025 Ortho-Trauma Care. All Rights Reserved.</p>
+    <p>&copy; 2026 Ortho-Trauma Care. All Rights Reserved.</p>
   </footer>
 
-  <!-- Appointment Popup -->
   <div class="popup" id="popupForm">
     <div class="popup-content">
       <span class="close">&times;</span>
@@ -111,5 +141,6 @@
       </form>
     </div>
   </div>
+
 </body>
 </html>
